@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Island</string>
+    <string name="accessibility_service_description">Renders the interactive Dynamic Island overlay around your front camera cutout with live media, notifications, calls, timers, and quick actions without reading private text content.</string>
+    <string name="notification_listener_label">Island Live Activities</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Studio</string>
+    <string name="nav_features">Modules</string>
+    <string name="nav_customize">Design</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding & Permissions -->
+    <string name="onboarding_title">Dynamic Island, Perfected</string>
+    <string name="onboarding_subtitle">Grant system access to wrap live activities seamlessly around your camera cutout.</string>
+    <string name="perm_accessibility_title">Island Overlay Service</string>
+    <string name="perm_accessibility_desc">Displays the interactive Island smoothly around your front camera cutout and status bar.</string>
+    <string name="perm_notifications_title">Notification &amp; Media Access</string>
+    <string name="perm_notifications_desc">Powers live music controls, album art, WhatsApp &amp; Telegram direct replies, and navigation.</string>
+    <string name="perm_bluetooth_title">Bluetooth Telemetry</string>
+    <string name="perm_bluetooth_desc">Displays connected headphones, battery levels, and audio pairing alerts in the pill.</string>
+    <string name="perm_phone_title">Call Controls</string>
+    <string name="perm_phone_desc">Enables live call duration tracking and one-tap answer or decline directly from the Island.</string>
+    <string name="perm_notifications_post_title">Timer &amp; Live Alerts</string>
+    <string name="perm_notifications_post_desc">Allows timer completions and status confirmations when the screen is off.</string>
+    <string name="perm_battery_title">Unrestricted Background</string>
+    <string name="perm_battery_desc">Prevents Android from pausing the Island overlay when idle or after reboot.</string>
+    <string name="action_grant">Enable</string>
+    <string name="action_granted">Active</string>
+    <string name="action_skip_to_studio">Continue to Studio</string>
+
+    <!-- Overlay & Accessibility Descriptions -->
+    <string name="cd_island_capsule">Dynamic Island interactive capsule</string>
+    <string name="cd_album_art">Album artwork</string>
+    <string name="cd_play_pause">Play or pause media</string>
+    <string name="cd_previous_track">Previous track</string>
+    <string name="cd_next_track">Next track</string>
+    <string name="cd_answer_call">Answer incoming call</string>
+    <string name="cd_decline_call">Decline or end call</string>
+    <string name="cd_send_reply">Send inline reply</string>
+    <string name="cd_close_reply">Close inline reply</string>
+    <string name="cd_toggle_flashlight">Toggle flashlight</string>
+    <string name="cd_toggle_ringer">Cycle ringer mode</string>
+    <string name="cd_timer_play_pause">Start or pause timer</string>
+    <string name="cd_timer_reset">Reset timer</string>
+    <string name="cd_hero_banner">Island liquid glass hero showcase</string>
+    <string name="cd_app_icon">Application icon</string>
+    <string name="cd_dismiss_activity">Dismiss activity</string>
+    <string name="cd_open_app">Open source application</string>
+    <string name="cd_expand_island">Expand Dynamic Island</string>
+    <string name="cd_collapse_island">Collapse Dynamic Island</string>
+
+    <!-- Actions & Labels -->
+    <string name="reply_placeholder">Reply inline…</string>
+    <string name="status_overlay_active">Overlay Active</string>
+    <string name="status_overlay_inactive">Overlay Paused</string>
+    <string name="notch_auto_detected">Auto-detected cutout</string>
+    <string name="notch_manual_override">Custom placement active</string>
+    <string name="empty_history_title">No notification history yet</string>
+    <string name="empty_history_subtitle">Incoming alerts from enabled apps will be indexed here and automatically pruned to keep memory lean.</string>
+</resources>

@@ -1,0 +1,14 @@
+# Baseline Profile rules for Island hot startup and overlay frame paths
+HSPLcom/example/IslandApplication;->onCreate()V
+HSPLcom/example/MainActivity;->onCreate(Landroid/os/Bundle;)V
+HSPLcom/example/domain/statemachine/IslandStateMachine;->**(**)**
+HSPLcom/example/overlay/IslandAccessibilityService;->**(**)**
+HSPLcom/example/overlay/OverlayLifecycleOwner;->**(**)**
+HSPLcom/example/overlay/ui/IslandOverlayRootKt;->**(**)**
+HSPLcom/example/overlay/ui/IslandExpandedContentKt;->**(**)**
+HSPLcom/example/overlay/ui/IslandGesturesKt;->**(**)**
+HSPLcom/example/overlay/ui/IslandVisualComponentsKt;->**(**)**
+HSPLcom/example/core/memory/BitmapCacheManager;->**(**)**
+HSPLcom/example/core/cutout/CutoutDetector;->**(**)**
+HSPLcom/example/feature/music/MusicFeatureModule;->**(**)**
+HSPLcom/example/feature/notifications/NotificationEventBridge;->**(**)**

@@ -1,0 +1,6 @@
+{
+  "name": "Island",
+  "description": "Dynamic Island overlay around the front camera cutout with live media, notifications, calls, timers, system telemetry, auto-notch detection, and full customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

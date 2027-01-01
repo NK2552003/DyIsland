@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application>
+        <!--
+            Strip LeakCanary's MAIN/LAUNCHER intent-filter from debug builds so MainActivity
+            remains the sole launcher entry point (prevents launching "0 Distinct Leaks" UI
+            instead of Island) while keeping LeakCanary background leak detection active.
+        -->
+        <activity-alias
+            android:name="leakcanary.internal.activity.LeakLauncherActivity"
+            android:enabled="false"
+            android:exported="false"
+            android:targetActivity="leakcanary.internal.activity.LeakActivity"
+            tools:node="replace" />
+    </application>
+
+</manifest>
